@@ -1,0 +1,16 @@
+---
+title: Rice Variety Classification (Custom CNN)
+emoji: 🌾
+colorFrom: green
+colorTo: blue
+sdk: streamlit
+python_version: "3.11"
+app_file: app.py
+pinned: false
+---
+
+# Rice Variety Classification – Custom CNN
+
+Streamlit app for the **Custom CNN** model. Upload an image and the model predicts the class.
+
+Files in this Space: `app.py`, `requirements.txt`, `rice_custom.keras` (the trained model).
