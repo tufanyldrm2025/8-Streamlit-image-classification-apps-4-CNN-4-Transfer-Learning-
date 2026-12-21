@@ -5,9 +5,12 @@ import numpy as np
 import cv2
 
 
+import os
+
 @st.cache_resource
 def get_model():
-    return load_model('rice_transfer.keras', compile=False)
+    model_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'rice_transfer.keras')
+    return load_model(model_path, compile=False)
 
 
 model = get_model()
